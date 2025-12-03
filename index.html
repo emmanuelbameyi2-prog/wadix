@@ -3,10 +3,73 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>myDocument</title>
+    <title>Simple Landing Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body{
+            background-color: rgb(78, 168, 101);
+            color: white;
+        }
+    </style>
 </head>
 <body>
-    <h1>sorry i was wrong</h1>
-    <p>i was the one</p>
+    <!--Hero Section-->
+    <div class="container mt-4">
+        <div class="row">
+            <!--Left column-->
+            <div class="col-md-6">
+                <h1 class="fw-bold">MY SIMPLE LANDING PAGE</h1>
+                <p class="lead">This is a simple landing page developed by me the author,
+                                purpose of page is to enlighten my knowledge more on bootstrap.
+                </p>
+                <a href="#" class="btn btn-primary">Get Started</a>
+            </div>
+            <!--Right column-->
+            <div class="col-md-6">
+                <img src="photo.jpg.webp" alt="#" class="img-fluid rounded-top rounded-bottom shadow-lg">
+            </div>
+        </div>
+    </div>
+    <!--Features Section-->
+    <div class="container mt-4">
+    <div class="row">
+        <!-- Column 1 -->
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Card 1</h5>
+                    <p class="card-text">This is some example text inside the first card.</p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Card 2</h5>
+                    <p class="card-text">This is some example text inside the second card.</p>
+                    <a href="#" class="btn btn-success">Learn more</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Card 3</h5>
+                    <p class="card-text">This is some example text inside the third card.</p>
+                    <a href="#" class="btn btn-danger">Contact</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<br>
+<!--footer section-->
+<footer class="text-center"><h5>&copy;CodeCrafters Academy</h5></footer>
 </body>
 </html>
